@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation · Johto Legends</title>
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/site.css">
+
+</head>
+<body>
+<header class="top">
+<a class="brand" href="index.html"><img src="../assets/logo.png" alt="Johto Legends"></a>
+<button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('menu')">☰</button>
+<nav class="main">
+<a href="index.html">Accueil</a>
+<a href="install.html" class="active">Installation</a>
+<a href="features.html">Nouveautés</a>
+<a href="wild.html">Pokémon sauvages</a>
+<a href="trainers.html">Dresseurs</a>
+<a href="forms.html">Formes de Johto</a>
+<a href="megas.html">Mégas</a>
+<a href="caps.html">Level caps</a>
+<a href="changes.html">Changements</a>
+<a href="changelog.html">Versions</a>
+<a href="credits.html">Crédits</a>
+<a class="lang" href="../en/install.html">English</a>
+</nav>
+</header>
+<main>
+<h1>Installation</h1>
+<p class="lead">Johto Legends se distribue sous forme de patch. Il te faut ta propre copie du jeu d'origine, extraite de ta cartouche.</p>
+<div class="note">Le patch sera publié avec la démo publique. Aucune ROM n'est, ni ne sera, partagée ici.</div>
+<h2>1. Le bon jeu de base</h2>
+<table class="narrow"><thead><tr><th>Patch</th><th>Jeu de base</th><th>SHA-1 du .nds</th></tr></thead><tbody>
+<tr><td>Français</td><td>Pokémon Version Or HeartGold (France), code IPKF</td><td><code>f09016569ee5dbac9dd0098d04927987c47645b9</code></td></tr>
+<tr><td>Anglais</td><td>Pokémon HeartGold (USA), code IPKE</td><td><code>4fcded0e2713dc03929845de631d0932ea2b5a37</code></td></tr>
+</tbody></table>
+<p>Un vérificateur de hash en ligne ou <a href="https://www.romhacking.net/hash/">ROM Hasher</a> donne le SHA-1 de ton fichier. S'il ne correspond pas, le patch refusera de s'appliquer.</p>
+<h2>2. Appliquer le patch (.xdelta)</h2>
+<ul>
+<li><b>Dans le navigateur</b> : <a href="https://www.marcrobledo.com/RomPatcher.js/">Rom Patcher JS</a>, choisis ton .nds, puis le .xdelta, puis « Apply patch ».</li>
+<li><b>Windows</b> : <a href="https://github.com/marco-calautti/DeltaPatcher">Delta Patcher</a>.</li>
+<li><b>Android</b> : UniPatcher (Play Store).</li>
+</ul>
+<h2>3. Jouer</h2>
+<ul>
+<li><b>PC</b> : <a href="https://melonds.kuribo64.net/">melonDS</a> (conseillé) ou DeSmuME.</li>
+<li><b>Android</b> : melonDS Android ou DraStic.</li>
+<li>Sur vraie console, avec un linker.</li>
+</ul>
+<h2>Questions fréquentes</h2>
+<dl>
+<dt>Puis-je reprendre une sauvegarde de HeartGold ?</dt><dd>Non, commence une nouvelle partie : les données sont trop différentes.</dd>
+<dt>Puis-je passer à une nouvelle version en gardant ma sauvegarde ?</dt><dd>En général oui ; le journal des versions précise quand il faut recommencer.</dd>
+<dt>Et SoulSilver ?</dt><dd>Le hack est fait sur HeartGold uniquement. Les Pokémon exclusifs à SoulSilver sont capturables.</dd>
+<dt>Le jeu plante</dt><dd>Vérifie d'abord le SHA-1 de ton jeu de base, puis signale le problème avec le lieu et ce que tu faisais.</dd>
+</dl>
+</main>
+<footer>Pokémon Johto Legends est un projet de fan gratuit et non commercial. Pokémon et les noms associés sont © Nintendo, Game Freak et Creatures. Aucune ROM n'est hébergée ni liée ici.</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
